@@ -1,0 +1,21 @@
+# Python & Virtual Environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+pyproject.toml
+uv.lock
+.python-version
+
+# Rahasia & Kredensial OAuth Google API (JANGAN DI-COMMIT)
+credentials.json
+token.json
+service_account.json
+.env
+
+# Hasil tangkapan kamera lokal & dokumen ekspor
+captures/
+*.jpg
+*.png
+*.pdf
